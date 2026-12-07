@@ -1,14 +1,30 @@
 {
-  "generated_at": "2026-12-05T23:58:34Z",
-  "updated_at": "2026-12-05T23:58:39Z",
+  "generated_at": "2026-12-07T00:07:27Z",
+  "updated_at": "2026-12-07T00:07:31Z",
   "items": [
     {
-      "key": "mechamania_holidayencore2026bundle",
-      "url": "https://humblebundle.com/games/mecha-mania-holiday-encore",
-      "machine_name": "mechamania_holidayencore2026bundle",
-      "title": "Holiday Encore 2026: MECHA MANIA",
+      "key": "biggerbetterbundleholidayeventencore2026_softwarebundle",
+      "url": "https://humblebundle.com/software/bigger-better-bundle-holiday-encore-2026-software",
+      "machine_name": "biggerbetterbundleholidayeventencore2026_softwarebundle",
+      "title": "Holiday Encore 2026: Bigger Better Bundle",
+      "category": "software",
+      "end_at": "2026-12-09T17:00:00"
+    },
+    {
+      "key": "forgottenrealmsvaultwizardscoast_holidayencore2026_bookbundle",
+      "url": "https://humblebundle.com/books/forgotten-realms-vault-wizards-coast-books-holiday-encore-2026",
+      "machine_name": "forgottenrealmsvaultwizardscoast_holidayencore2026_bookbundle",
+      "title": "Holiday Encore 2026: Forgotten Realms Vault by Wizards of the Coast",
+      "category": "books",
+      "end_at": "2026-12-09T17:00:00"
+    },
+    {
+      "key": "deckhallsgreatonhandheld_holidayencore2026bundle",
+      "url": "https://humblebundle.com/games/decked-out-collection-great-on-handheld-holiday-encore",
+      "machine_name": "deckhallsgreatonhandheld_holidayencore2026bundle",
+      "title": "Holiday Encore 2026: Decked Out Collection: Great on Handheld",
       "category": "games",
-      "end_at": "2026-12-08T17:00:00"
+      "end_at": "2026-12-09T17:00:00"
     },
     {
       "key": "dungeonmastersroleplayingessentials3dprintableminiaturessceneryholidayevent_softwarebundle",
@@ -16,6 +32,14 @@
       "machine_name": "dungeonmastersroleplayingessentials3dprintableminiaturessceneryholidayevent_softwarebundle",
       "title": "Holiday Encore 2026: Dungeon Masters Role-Playing Essentials- 3D Printable Miniatures & Scenery",
       "category": "software",
+      "end_at": "2026-12-08T17:00:00"
+    },
+    {
+      "key": "mechamania_holidayencore2026bundle",
+      "url": "https://humblebundle.com/games/mecha-mania-holiday-encore",
+      "machine_name": "mechamania_holidayencore2026bundle",
+      "title": "Holiday Encore 2026: MECHA MANIA",
+      "category": "games",
       "end_at": "2026-12-08T17:00:00"
     },
     {
@@ -43,20 +67,20 @@
       "end_at": "2026-12-25T19:00:00"
     },
     {
+      "key": "paxunpluggedtabletoproleplayinggamesshowcase_bookbundle",
+      "url": "https://humblebundle.com/books/pax-unplugged-tabletop-role-playing-games-showcase",
+      "machine_name": "paxunpluggedtabletoproleplayinggamesshowcase_bookbundle",
+      "title": "PAX Unplugged Tabletop Role-Playing Games Showcase",
+      "category": "books",
+      "end_at": "2026-12-24T19:00:00"
+    },
+    {
       "key": "cutequirkygothandspookycrochetandamigurumipagestreet_bookbundle",
       "url": "https://humblebundle.com/books/cute-quirky-goth-and-spooky-crochet-and-amigurumi-page-street-books",
       "machine_name": "cutequirkygothandspookycrochetandamigurumipagestreet_bookbundle",
       "title": "Humble Craft Book Bundle: Cute, Quirky, Goth, and Spooky: Crochet and Amigurumi by Page Street",
       "category": "books",
       "end_at": "2026-12-10T19:00:00"
-    },
-    {
-      "key": "kodanshapresentsblyurimorefromichijinsha_holidayencore2026_bookbundle",
-      "url": "https://humblebundle.com/books/kodansha-presents-bl-yuri-more-from-ichijinsha-books-holiday-encore-2026",
-      "machine_name": "kodanshapresentsblyurimorefromichijinsha_holidayencore2026_bookbundle",
-      "title": "Holiday Encore 2026: Kodansha Presents: BL, Yuri & More from Ichijinsha",
-      "category": "books",
-      "end_at": "2026-12-07T17:00:00"
     },
     {
       "key": "theultimatelinuxprogrammingbundle_softwarebundle",
@@ -91,12 +115,12 @@
       "end_at": "2026-12-26T05:00:00"
     },
     {
-      "key": "paxunpluggedtabletoproleplayinggamesshowcase_bookbundle",
-      "url": "https://humblebundle.com/books/pax-unplugged-tabletop-role-playing-games-showcase",
-      "machine_name": "paxunpluggedtabletoproleplayinggamesshowcase_bookbundle",
-      "title": "PAX Unplugged Tabletop Role-Playing Games Showcase",
+      "key": "kodanshapresentsblyurimorefromichijinsha_holidayencore2026_bookbundle",
+      "url": "https://humblebundle.com/books/kodansha-presents-bl-yuri-more-from-ichijinsha-books-holiday-encore-2026",
+      "machine_name": "kodanshapresentsblyurimorefromichijinsha_holidayencore2026_bookbundle",
+      "title": "Holiday Encore 2026: Kodansha Presents: BL, Yuri & More from Ichijinsha",
       "category": "books",
-      "end_at": "2026-12-24T19:00:00"
+      "end_at": "2026-12-07T17:00:00"
     },
     {
       "key": "makemusicchangelives_HOLIDAYENCORE2026_softwarebundle",
@@ -115,44 +139,52 @@
       "end_at": "2026-12-23T19:00:00"
     },
     {
-      "key": "softwareengineeringmanning_holidayencore2026_bookbundle",
-      "url": "https://humblebundle.com/books/software-engineering-manning-books-holiday-encore-2026",
-      "machine_name": "softwareengineeringmanning_holidayencore2026_bookbundle",
-      "title": "Holiday Encore 2026: Software Engineering by Manning",
-      "category": "books",
-      "end_at": "2026-12-06T17:00:00"
-    },
-    {
-      "key": "bladeskingdombundle",
-      "url": "https://humblebundle.com/games/blades-kingdom-bundle",
-      "machine_name": "bladeskingdombundle",
-      "title": "Blades & Kingdoms Bundle",
+      "key": "betterwithfriends_coopbuddypacks_bundle",
+      "url": "https://humblebundle.com/games/better-with-friends-co-op-buddy-packs",
+      "machine_name": "betterwithfriends_coopbuddypacks_bundle",
+      "title": "Better With Friends: Co-Op Buddy Packs",
       "category": "games",
-      "end_at": "2026-12-25T05:00:00"
+      "end_at": "2026-12-17T05:00:00"
     },
     {
-      "key": "moderndataengineeringmasterclassbypackt_bookbundle",
-      "url": "https://humblebundle.com/books/modern-data-engineering-masterclass-by-packt-books",
-      "machine_name": "moderndataengineeringmasterclassbypackt_bookbundle",
-      "title": "Modern Data Engineering Masterclass by Packt",
+      "key": "cpluspluscareertoolkitfromfirstcodetocodinginterviews_softwarebundle",
+      "url": "https://humblebundle.com/software/c-plus-plus-career-toolkit-from-first-code-to-coding-interviews-bundle-software",
+      "machine_name": "cpluspluscareertoolkitfromfirstcodetocodinginterviews_softwarebundle",
+      "title": "C++ Career Toolkit: From First Code to Coding Interviews",
+      "category": "software",
+      "end_at": "2026-12-23T19:00:00"
+    },
+    {
+      "key": "13thage_softwarebundle",
+      "url": "https://humblebundle.com/software/13th-age-pelgrane-press-softwarebundle",
+      "machine_name": "13thage_softwarebundle",
+      "title": "Humble Software Bundle: 13th Age",
+      "category": "software",
+      "end_at": "2026-12-23T19:00:00"
+    },
+    {
+      "key": "ultimategameaudiobundle_softwarebundle",
+      "url": "https://humblebundle.com/software/gigantic-game-audio-bundle-access-300000-premium-music-and-sound-effects-2-software",
+      "machine_name": "ultimategameaudiobundle_softwarebundle",
+      "title": "Gigantic Game Audio Bundle - Access 300,000 Premium Music and Sound Effects",
+      "category": "software",
+      "end_at": "2026-12-24T19:00:00"
+    },
+    {
+      "key": "draculadossier_bookbundle",
+      "url": "https://humblebundle.com/books/dracula-dossier-books",
+      "machine_name": "draculadossier_bookbundle",
+      "title": "Dracula Dossier",
       "category": "books",
       "end_at": "2026-12-24T19:00:00"
     },
     {
-      "key": "builtdifferentlybuildergames_holidayencore2026bundle",
-      "url": "https://humblebundle.com/games/built-differently-builder-games-holiday-encore-2026",
-      "machine_name": "builtdifferentlybuildergames_holidayencore2026bundle",
-      "title": "Holiday Encore 2026: Built Differently: Builder Games",
-      "category": "games",
-      "end_at": "2026-12-06T17:00:00"
-    },
-    {
-      "key": "beforeabsolutehowlegendswerebornimagecomics_bookbundle",
-      "url": "https://humblebundle.com/books/before-absolute-how-legends-were-born-image-comics-books",
-      "machine_name": "beforeabsolutehowlegendswerebornimagecomics_bookbundle",
-      "title": "Humble Comic Bundle: Before Absolute: How Legends Were Born by Image Comics",
+      "key": "alandeanfosterhumanxspellsingermoreopenroadmedia_bookbundle",
+      "url": "https://humblebundle.com/books/alan-dean-foster-humanx-spellsinger-more-open-road-media-books",
+      "machine_name": "alandeanfosterhumanxspellsingermoreopenroadmedia_bookbundle",
+      "title": "Humble Book Bundle: Alan Dean Foster: Humanx, Spellsinger & More by Open Road Media",
       "category": "books",
-      "end_at": "2026-12-10T19:00:00"
+      "end_at": "2026-12-12T19:00:00"
     },
     {
       "key": "towerdefense2_holidayencore2026bundle",
@@ -171,42 +203,34 @@
       "end_at": "2026-12-24T05:00:00"
     },
     {
-      "key": "betterwithfriends_coopbuddypacks_bundle",
-      "url": "https://humblebundle.com/games/better-with-friends-co-op-buddy-packs",
-      "machine_name": "betterwithfriends_coopbuddypacks_bundle",
-      "title": "Better With Friends: Co-Op Buddy Packs",
+      "key": "bladeskingdombundle",
+      "url": "https://humblebundle.com/games/blades-kingdom-bundle",
+      "machine_name": "bladeskingdombundle",
+      "title": "Blades & Kingdoms Bundle",
       "category": "games",
-      "end_at": "2026-12-17T05:00:00"
+      "end_at": "2026-12-25T05:00:00"
     },
     {
-      "key": "cpluspluscareertoolkitfromfirstcodetocodinginterviews_softwarebundle",
-      "url": "https://humblebundle.com/software/c-plus-plus-career-toolkit-from-first-code-to-coding-interviews-bundle-software",
-      "machine_name": "cpluspluscareertoolkitfromfirstcodetocodinginterviews_softwarebundle",
-      "title": "C++ Career Toolkit: From First Code to Coding Interviews",
-      "category": "software",
-      "end_at": "2026-12-23T19:00:00"
-    },
-    {
-      "key": "alandeanfosterhumanxspellsingermoreopenroadmedia_bookbundle",
-      "url": "https://humblebundle.com/books/alan-dean-foster-humanx-spellsinger-more-open-road-media-books",
-      "machine_name": "alandeanfosterhumanxspellsingermoreopenroadmedia_bookbundle",
-      "title": "Humble Book Bundle: Alan Dean Foster: Humanx, Spellsinger & More by Open Road Media",
+      "key": "seananmcguirewaywardchildren_bookbundle",
+      "url": "https://humblebundle.com/books/seanan-mcguire-wayward-children-and-more-tor-books",
+      "machine_name": "seananmcguirewaywardchildren_bookbundle",
+      "title": "Humble Book Bundle: Seanan McGuire's Wayward Children and More! by TOR Books",
       "category": "books",
-      "end_at": "2026-12-12T19:00:00"
+      "end_at": "2026-12-22T19:00:00"
     },
     {
-      "key": "13thage_softwarebundle",
-      "url": "https://humblebundle.com/software/13th-age-pelgrane-press-softwarebundle",
-      "machine_name": "13thage_softwarebundle",
-      "title": "Humble Software Bundle: 13th Age",
-      "category": "software",
-      "end_at": "2026-12-23T19:00:00"
+      "key": "beforeabsolutehowlegendswerebornimagecomics_bookbundle",
+      "url": "https://humblebundle.com/books/before-absolute-how-legends-were-born-image-comics-books",
+      "machine_name": "beforeabsolutehowlegendswerebornimagecomics_bookbundle",
+      "title": "Humble Comic Bundle: Before Absolute: How Legends Were Born by Image Comics",
+      "category": "books",
+      "end_at": "2026-12-10T19:00:00"
     },
     {
-      "key": "draculadossier_bookbundle",
-      "url": "https://humblebundle.com/books/dracula-dossier-books",
-      "machine_name": "draculadossier_bookbundle",
-      "title": "Dracula Dossier",
+      "key": "moderndataengineeringmasterclassbypackt_bookbundle",
+      "url": "https://humblebundle.com/books/modern-data-engineering-masterclass-by-packt-books",
+      "machine_name": "moderndataengineeringmasterclassbypackt_bookbundle",
+      "title": "Modern Data Engineering Masterclass by Packt",
       "category": "books",
       "end_at": "2026-12-24T19:00:00"
     },
@@ -219,28 +243,12 @@
       "end_at": "2026-12-23T19:00:00"
     },
     {
-      "key": "seananmcguirewaywardchildren_bookbundle",
-      "url": "https://humblebundle.com/books/seanan-mcguire-wayward-children-and-more-tor-books",
-      "machine_name": "seananmcguirewaywardchildren_bookbundle",
-      "title": "Humble Book Bundle: Seanan McGuire's Wayward Children and More! by TOR Books",
-      "category": "books",
-      "end_at": "2026-12-22T19:00:00"
-    },
-    {
-      "key": "ultimategameaudiobundle_softwarebundle",
-      "url": "https://humblebundle.com/software/gigantic-game-audio-bundle-access-300000-premium-music-and-sound-effects-2-software",
-      "machine_name": "ultimategameaudiobundle_softwarebundle",
-      "title": "Gigantic Game Audio Bundle - Access 300,000 Premium Music and Sound Effects",
-      "category": "software",
-      "end_at": "2026-12-24T19:00:00"
-    },
-    {
-      "key": "learntomakegamesingodot4gamedevtv_2026holidayencore_softwarebundle",
-      "url": "https://humblebundle.com/software/learn-to-make-games-in-godot-4-gamedevtv-2026-software-encore",
-      "machine_name": "learntomakegamesingodot4gamedevtv_2026holidayencore_softwarebundle",
-      "title": "Holiday Encore 2026: Learn To Make Games in Godot 4 by GameDev.tv",
-      "category": "software",
-      "end_at": "2026-12-06T17:00:00"
+      "key": "loveyoutodeathbundle_holidayencore2026bundle",
+      "url": "https://humblebundle.com/games/love-you-to-death-bundle-holiday-encore",
+      "machine_name": "loveyoutodeathbundle_holidayencore2026bundle",
+      "title": "Holiday Encore 2026: Love You to Death Bundle",
+      "category": "games",
+      "end_at": "2026-12-08T17:00:00"
     },
     {
       "key": "astragoncybermondaysimfest_bundle",
@@ -251,12 +259,12 @@
       "end_at": "2026-12-22T05:00:00"
     },
     {
-      "key": "loveyoutodeathbundle_holidayencore2026bundle",
-      "url": "https://humblebundle.com/games/love-you-to-death-bundle-holiday-encore",
-      "machine_name": "loveyoutodeathbundle_holidayencore2026bundle",
-      "title": "Holiday Encore 2026: Love You to Death Bundle",
-      "category": "games",
-      "end_at": "2026-12-08T17:00:00"
+      "key": "theultimatesolosoftwaredeveloperbymanning_bookbundle",
+      "url": "https://humblebundle.com/books/the-ultimate-solo-software-developer-manning-books-bookbundle",
+      "machine_name": "theultimatesolosoftwaredeveloperbymanning_bookbundle",
+      "title": "The Ultimate Solo Software Developer by Manning",
+      "category": "books",
+      "end_at": "2026-12-21T19:00:00"
     },
     {
       "key": "interfacingwithmachinelearningoreilly_holidayencore2026_bookbundle",
@@ -267,12 +275,12 @@
       "end_at": "2026-12-07T17:00:00"
     },
     {
-      "key": "theultimatesolosoftwaredeveloperbymanning_bookbundle",
-      "url": "https://humblebundle.com/books/the-ultimate-solo-software-developer-manning-books-bookbundle",
-      "machine_name": "theultimatesolosoftwaredeveloperbymanning_bookbundle",
-      "title": "The Ultimate Solo Software Developer by Manning",
-      "category": "books",
-      "end_at": "2026-12-21T19:00:00"
+      "key": "eldritchswarmarmystl5E_softwarebundle",
+      "url": "https://humblebundle.com/software/eldritch-swarm-army-stl-5e-software",
+      "machine_name": "eldritchswarmarmystl5E_softwarebundle",
+      "title": "Eldritch Swarm Army STL & 5E Bundle",
+      "category": "software",
+      "end_at": "2026-12-10T19:00:00"
     },
     {
       "key": "allinonegamedevessentialsbundle_softwarebundle",
@@ -283,12 +291,12 @@
       "end_at": "2026-12-10T19:00:00"
     },
     {
-      "key": "eldritchswarmarmystl5E_softwarebundle",
-      "url": "https://humblebundle.com/software/eldritch-swarm-army-stl-5e-software",
-      "machine_name": "eldritchswarmarmystl5E_softwarebundle",
-      "title": "Eldritch Swarm Army STL & 5E Bundle",
-      "category": "software",
-      "end_at": "2026-12-10T19:00:00"
+      "key": "warhammer_age_of_sigmar_soulboundbundle",
+      "url": "https://humblebundle.com/books/warhammer-age-of-sigmar-soulbound-bundle",
+      "machine_name": "warhammer_age_of_sigmar_soulboundbundle",
+      "title": "Warhammer Age of Sigmar: Soulbound Bundle",
+      "category": "books",
+      "end_at": "2026-12-19T19:00:00"
     },
     {
       "key": "100yearspoulandersonopenroadmedia_bookbundle",
@@ -297,14 +305,6 @@
       "title": "Humble Book Bundle: 100 Years of Poul Anderson by Open Road Media",
       "category": "books",
       "end_at": "2026-12-08T19:00:00"
-    },
-    {
-      "key": "warhammer_age_of_sigmar_soulboundbundle",
-      "url": "https://humblebundle.com/books/warhammer-age-of-sigmar-soulbound-bundle",
-      "machine_name": "warhammer_age_of_sigmar_soulboundbundle",
-      "title": "Warhammer Age of Sigmar: Soulbound Bundle",
-      "category": "books",
-      "end_at": "2026-12-19T19:00:00"
     },
     {
       "key": "thebestofwickedhousehorror_bookbundle",
@@ -339,20 +339,12 @@
       "end_at": "2026-12-17T19:00:00"
     },
     {
-      "key": "digitalartandcoloringcollection_softwarebundle",
-      "url": "https://humblebundle.com/software/digital-art-and-coloring-collection-software",
-      "machine_name": "digitalartandcoloringcollection_softwarebundle",
-      "title": "Digital Art & Coloring Collection",
+      "key": "sci-fimodernandwastelandapocolypticsurvivors-3dprintablebundle",
+      "url": "https://humblebundle.com/software/sci-fi-modern-and-wasteland-apocolyptic-survivors-3dprintable-bundle",
+      "machine_name": "sci-fimodernandwastelandapocolypticsurvivors-3dprintablebundle",
+      "title": "Sci-fi Modern & Wasteland Apocalyptic Survivors - 3D Printable Bundle",
       "category": "software",
-      "end_at": "2026-12-16T19:00:00"
-    },
-    {
-      "key": "epicrfmusicmastercollection_softwarebundle",
-      "url": "https://humblebundle.com/software/epic-rf-music-master-collection-softwarebundle",
-      "machine_name": "epicrfmusicmastercollection_softwarebundle",
-      "title": "Epic Royalty-Free Music Master Collection",
-      "category": "software",
-      "end_at": "2026-12-16T19:00:00"
+      "end_at": "2026-12-14T19:00:00"
     },
     {
       "key": "buildersblueprint_bundle",
@@ -363,36 +355,20 @@
       "end_at": "2026-12-17T05:00:00"
     },
     {
-      "key": "gamedevmarketepicrpgaudiobundle40hrsmusic26000sfx_softwarebundle",
-      "url": "https://humblebundle.com/software/gamedev-market-epic-rpg-audio-bundle-40-hrs-music-26000-sfx-software",
-      "machine_name": "gamedevmarketepicrpgaudiobundle40hrsmusic26000sfx_softwarebundle",
-      "title": "GameDev Market: Epic RPG Audio Bundle - 40+ hrs of music & 26,000+ SFX",
+      "key": "epicrfmusicmastercollection_softwarebundle",
+      "url": "https://humblebundle.com/software/epic-rf-music-master-collection-softwarebundle",
+      "machine_name": "epicrfmusicmastercollection_softwarebundle",
+      "title": "Epic Royalty-Free Music Master Collection",
       "category": "software",
-      "end_at": "2026-12-14T19:00:00"
+      "end_at": "2026-12-16T19:00:00"
     },
     {
-      "key": "essentialhardcasecrimecollection_bookbundle",
-      "url": "https://humblebundle.com/books/essential-hard-case-crime-collection-books",
-      "machine_name": "essentialhardcasecrimecollection_bookbundle",
-      "title": "Humble Book and Comic Bundle: The Essential Hard Case Crime Collection",
-      "category": "books",
-      "end_at": "2026-12-14T19:00:00"
-    },
-    {
-      "key": "mothershipthirdpartyadventurebundle_bookbundle",
-      "url": "https://humblebundle.com/books/mothership-thirdparty-adventure-bundle-books",
-      "machine_name": "mothershipthirdpartyadventurebundle_bookbundle",
-      "title": "Mothership Third Party Adventure Bundle",
-      "category": "books",
-      "end_at": "2026-12-15T19:00:00"
-    },
-    {
-      "key": "sci-fimodernandwastelandapocolypticsurvivors-3dprintablebundle",
-      "url": "https://humblebundle.com/software/sci-fi-modern-and-wasteland-apocolyptic-survivors-3dprintable-bundle",
-      "machine_name": "sci-fimodernandwastelandapocolypticsurvivors-3dprintablebundle",
-      "title": "Sci-fi Modern & Wasteland Apocalyptic Survivors - 3D Printable Bundle",
+      "key": "digitalartandcoloringcollection_softwarebundle",
+      "url": "https://humblebundle.com/software/digital-art-and-coloring-collection-software",
+      "machine_name": "digitalartandcoloringcollection_softwarebundle",
+      "title": "Digital Art & Coloring Collection",
       "category": "software",
-      "end_at": "2026-12-14T19:00:00"
+      "end_at": "2026-12-16T19:00:00"
     },
     {
       "key": "madcavestudiospresentsmanganakamapress_bookbundle",
@@ -403,12 +379,36 @@
       "end_at": "2026-12-16T19:00:00"
     },
     {
+      "key": "mothershipthirdpartyadventurebundle_bookbundle",
+      "url": "https://humblebundle.com/books/mothership-thirdparty-adventure-bundle-books",
+      "machine_name": "mothershipthirdpartyadventurebundle_bookbundle",
+      "title": "Mothership Third Party Adventure Bundle",
+      "category": "books",
+      "end_at": "2026-12-15T19:00:00"
+    },
+    {
+      "key": "gamedevmarketepicrpgaudiobundle40hrsmusic26000sfx_softwarebundle",
+      "url": "https://humblebundle.com/software/gamedev-market-epic-rpg-audio-bundle-40-hrs-music-26000-sfx-software",
+      "machine_name": "gamedevmarketepicrpgaudiobundle40hrsmusic26000sfx_softwarebundle",
+      "title": "GameDev Market: Epic RPG Audio Bundle - 40+ hrs of music & 26,000+ SFX",
+      "category": "software",
+      "end_at": "2026-12-14T19:00:00"
+    },
+    {
       "key": "ultimateaiagentsandapplicationsbundlebymanning_bookbundle",
       "url": "https://humblebundle.com/books/ultimate-ai-agents-and-applications-manning-books-bookbundle",
       "machine_name": "ultimateaiagentsandapplicationsbundlebymanning_bookbundle",
       "title": "Ultimate AI Agents and Applications Bundle by Manning",
       "category": "books",
       "end_at": "2026-12-15T19:00:00"
+    },
+    {
+      "key": "essentialhardcasecrimecollection_bookbundle",
+      "url": "https://humblebundle.com/books/essential-hard-case-crime-collection-books",
+      "machine_name": "essentialhardcasecrimecollection_bookbundle",
+      "title": "Humble Book and Comic Bundle: The Essential Hard Case Crime Collection",
+      "category": "books",
+      "end_at": "2026-12-14T19:00:00"
     },
     {
       "key": "abramscomicartsshowcase_bookbundle",
@@ -451,14 +451,6 @@
       "end_at": "2026-12-11T19:00:00"
     },
     {
-      "key": "pythoninneweraoreilly_bookbundle",
-      "url": "https://humblebundle.com/books/python-in-new-era-oreilly-books",
-      "machine_name": "pythoninneweraoreilly_bookbundle",
-      "title": "Humble Tech Book Bundle: Python in the New Era by O'Reilly",
-      "category": "books",
-      "end_at": "2026-12-14T19:00:00"
-    },
-    {
       "key": "deckthehallswithdeckbuilders_bundle",
       "url": "https://humblebundle.com/games/deck-the-halls-with-deckbuilders",
       "machine_name": "deckthehallswithdeckbuilders_bundle",
@@ -467,12 +459,12 @@
       "end_at": "2026-12-19T05:00:00"
     },
     {
-      "key": "unitygamesystemsbundle_softwarebundle",
-      "url": "https://humblebundle.com/software/unity-game-systems-bundle-software",
-      "machine_name": "unitygamesystemsbundle_softwarebundle",
-      "title": "Unity Game Systems Bundle",
-      "category": "software",
-      "end_at": "2026-12-07T19:00:00"
+      "key": "pythoninneweraoreilly_bookbundle",
+      "url": "https://humblebundle.com/books/python-in-new-era-oreilly-books",
+      "machine_name": "pythoninneweraoreilly_bookbundle",
+      "title": "Humble Tech Book Bundle: Python in the New Era by O'Reilly",
+      "category": "books",
+      "end_at": "2026-12-14T19:00:00"
     },
     {
       "key": "completejevpersonalaiassistantsbundle_softwarebundle",
@@ -481,6 +473,14 @@
       "title": "Complete Jev & Personal AI Assistants Bundle",
       "category": "software",
       "end_at": "2026-12-09T19:00:00"
+    },
+    {
+      "key": "unitygamesystemsbundle_softwarebundle",
+      "url": "https://humblebundle.com/software/unity-game-systems-bundle-software",
+      "machine_name": "unitygamesystemsbundle_softwarebundle",
+      "title": "Unity Game Systems Bundle",
+      "category": "software",
+      "end_at": "2026-12-07T19:00:00"
     },
     {
       "key": "europeancomicsshowcaseablazeandnbm_bookbundle",
@@ -523,20 +523,20 @@
       "end_at": "2026-12-08T19:00:00"
     },
     {
-      "key": "ultimatesoundtracksuitedeluxe_softwarebundle",
-      "url": "https://humblebundle.com/software/ultimate-soundtrack-suite-deluxe-software",
-      "machine_name": "ultimatesoundtracksuitedeluxe_softwarebundle",
-      "title": "Ultimate Soundtrack Suite Deluxe",
-      "category": "software",
-      "end_at": "2026-12-14T19:00:00"
-    },
-    {
       "key": "survivalfittest_bundle",
       "url": "https://humblebundle.com/games/survival-fittest",
       "machine_name": "survivalfittest_bundle",
       "title": "Humble 15th Anniversary - Survival of the Fittest",
       "category": "games",
       "end_at": "2026-12-15T05:00:00"
+    },
+    {
+      "key": "ultimatesoundtracksuitedeluxe_softwarebundle",
+      "url": "https://humblebundle.com/software/ultimate-soundtrack-suite-deluxe-software",
+      "machine_name": "ultimatesoundtracksuitedeluxe_softwarebundle",
+      "title": "Ultimate Soundtrack Suite Deluxe",
+      "category": "software",
+      "end_at": "2026-12-14T19:00:00"
     },
     {
       "key": "ultimateelfquestdarkhorsecomics_bookbundle",
@@ -587,20 +587,20 @@
       "end_at": "2026-12-08T19:00:00"
     },
     {
-      "key": "runequestclassiccollectionchaosium_bookbundle",
-      "url": "https://humblebundle.com/books/runequest-classic-collection-chaosium-books",
-      "machine_name": "runequestclassiccollectionchaosium_bookbundle",
-      "title": "Humble RPG Bundle: RuneQuest Classic Collection by Chaosium",
-      "category": "books",
-      "end_at": "2026-12-11T19:00:00"
-    },
-    {
       "key": "fantagraphicspresentstakumigraphicsartcrafteastasiancomics_bookbundle",
       "url": "https://humblebundle.com/books/fantagraphics-presents-takumigraphics-art-craft-east-asian-comics-books",
       "machine_name": "fantagraphicspresentstakumigraphicsartcrafteastasiancomics_bookbundle",
       "title": "Humble Comic Bundle: Fantagraphics Presents Takumigraphics: The Art & Craft of East Asian Comics",
       "category": "books",
       "end_at": "2026-12-09T19:00:00"
+    },
+    {
+      "key": "runequestclassiccollectionchaosium_bookbundle",
+      "url": "https://humblebundle.com/books/runequest-classic-collection-chaosium-books",
+      "machine_name": "runequestclassiccollectionchaosium_bookbundle",
+      "title": "Humble RPG Bundle: RuneQuest Classic Collection by Chaosium",
+      "category": "books",
+      "end_at": "2026-12-11T19:00:00"
     }
   ]
 }
