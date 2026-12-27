@@ -48,6 +48,50 @@ class DetailsTests(unittest.TestCase):
         self.assertEqual([tier["items"][0]["title"] for tier in parsed["tiers"]],
                          ["Base Item", "Base Item", "Base Item"])
 
+    def test_resolves_december_reference_indices_before_tier_sorting(self):
+        # Both tier-0 references appeared in the December 25 run.
+        # The tier-1 reference appeared in the December 26 run.
+        originals = [{"key": f"book-{i}", "title": f"Book {i}"} for i in range(53)]
+        bundle = {"tiers": [
+            {"sku": "original-first", "price": {"amount": 20}, "bundleItems": originals},
+            {"sku": "original-second", "price": {"amount": 5}, "bundleItems": [
+                {"key": "other-0", "title": "Other 0"},
+                {"key": "other-1", "title": "Other 1"},
+                {"key": "other-2", "title": "Other 2"},
+                {"key": "other-3", "title": "Other 3"},
+            ]},
+            {"sku": "references", "price": {"amount": 30}, "bundleItems": [
+                "$f:props:children:1:0:props:children:props:bundlePage:tiers:0:bundleItems:0",
+                "$f:props:children:1:0:props:children:props:bundlePage:tiers:0:bundleItems:52",
+                "$f:props:children:1:0:props:children:props:bundlePage:tiers:1:bundleItems:3",
+            ]},
+            {"sku": "chain", "price": {"amount": 40}, "bundleItems": [
+                "$e:0:props:children:props:bundlePage:tiers:2:bundleItems:1",
+                "$e:props:children:0:props:children:props:bundlePage:tiers:2:bundleItems:2",
+            ]},
+        ]}
+        source = {"url": "https://example.com/bundle", "title": "Regression"}
+        with patch.object(details, "fetch_html", return_value=next_page(bundle)):
+            result = details.parse_bundle(source)
+        self.assertEqual([tier["key"] for tier in result["tiers"]],
+                         ["original-second", "original-first", "references", "chain"])
+        self.assertEqual([(item["title"], item["machine_name"]) for item in result["tiers"][2]["items"]],
+                         [("Book 0", "book-0"), ("Book 52", "book-52"), ("Other 3", "other-3")])
+        self.assertEqual([item["machine_name"] for item in result["tiers"][3]["items"]],
+                         ["book-52", "other-3"])
+
+    def test_rejects_out_of_range_december_reference(self):
+        ref = "$f:props:children:1:0:props:children:props:bundlePage:tiers:0:bundleItems:52"
+        bundle = {"tiers": [{"price": {"amount": 5}, "bundleItems": [ref]}]}
+        with self.assertRaisesRegex(ValueError, "invalid bundle item reference target"):
+            details.parse_next_bundle({"url": "https://example.com/bundle"}, bundle)
+
+    def test_rejects_cyclic_december_reference(self):
+        ref = "$f:props:children:1:0:props:children:props:bundlePage:tiers:0:bundleItems:0"
+        bundle = {"tiers": [{"price": {"amount": 5}, "bundleItems": [ref]}]}
+        with self.assertRaisesRegex(ValueError, "cyclic bundle item reference"):
+            details.parse_next_bundle({"url": "https://example.com/bundle"}, bundle)
+
     def test_rejects_cyclic_references(self):
         ref = "$e:props:children:0:props:children:props:bundlePage:tiers:0:bundleItems:0"
         bundle = {"tiers": [{"price": {"amount": 5}, "bundleItems": [ref]}]}

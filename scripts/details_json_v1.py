@@ -160,7 +160,7 @@ def parse_next_bundle(source: dict[str, Any], bundle: dict[str, Any]) -> dict[st
     raw_tiers = bundle.get("tiers") or []
     reference = re.compile(
         r"^\$[0-9a-f]+:"
-        r"(?:0:props:children|props:children:0:props:children)"
+        r"(?:0:props:children|props:children:0:props:children|props:children:1:0:props:children)"
         r":props:bundlePage:tiers:(\d+):bundleItems:(\d+)$"
     )
 
