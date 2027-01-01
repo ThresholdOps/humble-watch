@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T23:27:34Z",
-  "updated_at": "2026-12-31T23:27:35Z",
+  "generated_at": "2027-01-01T23:29:35Z",
+  "updated_at": "2027-01-01T23:29:36Z",
   "items": [
     {
       "key": "animemangacartoonskawaiidrawingopenroadmedia_bookbundle",
@@ -9,14 +9,6 @@
       "title": "Humble Craft Book Bundle: Anime, Manga, Cartoons, and Kawaii Drawing by Open Road Media",
       "category": "books",
       "end_at": "2027-01-21T19:00:00"
-    },
-    {
-      "key": "endofyearunrealenginebundle_softwarebundle",
-      "url": "https://humblebundle.com/software/endofyear-unrealenginebundle-softwarebundle",
-      "machine_name": "endofyearunrealenginebundle_softwarebundle",
-      "title": "End of Year Unreal Engine Bundle",
-      "category": "software",
-      "end_at": "2027-01-01T03:00:00"
     },
     {
       "key": "escapeenthusiastbundle_bundle",
@@ -91,6 +83,14 @@
       "end_at": "2027-01-17T19:00:00"
     },
     {
+      "key": "appliedacousticsbundle_softwarebundle",
+      "url": "https://humblebundle.com/software/applied-acoustics-bundle",
+      "machine_name": "appliedacousticsbundle_softwarebundle",
+      "title": "APPLIED ACOUSTICS Bundle (Music instruments, synthesizers, effect plug-ins) ",
+      "category": "software",
+      "end_at": "2027-01-13T19:00:00"
+    },
+    {
       "key": "worldbuildersthegreatoutdoors_softwarebundle",
       "url": "https://humblebundle.com/software/world-builders-the-great-outdoors-software",
       "machine_name": "worldbuildersthegreatoutdoors_softwarebundle",
@@ -99,52 +99,12 @@
       "end_at": "2027-01-09T19:00:00"
     },
     {
-      "key": "winterindiehorrors_bundle",
-      "url": "https://humblebundle.com/games/winter-indie-horrors",
-      "machine_name": "winterindiehorrors_bundle",
-      "title": "Winter Indie Horrors",
-      "category": "games",
-      "end_at": "2027-01-16T05:00:00"
-    },
-    {
-      "key": "beatemups2games",
-      "url": "https://humblebundle.com/games/beatdown-brigade-bundle",
-      "machine_name": "beatemups2games",
-      "title": "Beatdown Brigade Bundle",
-      "category": "games",
-      "end_at": "2027-01-08T05:00:00"
-    },
-    {
-      "key": "bestofhumblebundle_completedesignstudio_softwarebundle",
-      "url": "https://humblebundle.com/software/best-of-humble-bundle-complete-design-studio",
-      "machine_name": "bestofhumblebundle_completedesignstudio_softwarebundle",
-      "title": "Best of Humble Bundle: Complete Design Studio",
-      "category": "software",
-      "end_at": "2027-01-14T19:00:00"
-    },
-    {
       "key": "digitalsantabundle_softwarebundle",
       "url": "https://humblebundle.com/software/digital-santa-bundle",
       "machine_name": "digitalsantabundle_softwarebundle",
       "title": "Digital Santa Bundle",
       "category": "software",
       "end_at": "2027-01-07T19:00:00"
-    },
-    {
-      "key": "1000printableterraintilesbymasterofrealms_softwarebundle",
-      "url": "https://humblebundle.com/software/1000-printable-terrain-tiles-by-master-of-realms-software",
-      "machine_name": "1000printableterraintilesbymasterofrealms_softwarebundle",
-      "title": "Humble RPG: 1,000+ 3D-Printable Terrain Tiles by Master of Realms",
-      "category": "software",
-      "end_at": "2027-01-15T19:00:00"
-    },
-    {
-      "key": "best-of-humble-bundle-buildersvaulthivemindunrealedition_softwarebundle",
-      "url": "https://humblebundle.com/software/best-of-humble-bundle-builders-vault-hivemind-unreal-edition-software",
-      "machine_name": "best-of-humble-bundle-buildersvaulthivemindunrealedition_softwarebundle",
-      "title": "Best of The Builder’s Vault by Hivemind - Unreal Engine Edition",
-      "category": "software",
-      "end_at": "2027-01-15T19:00:00"
     },
     {
       "key": "skullforgestudiosmultiversestlbundle_softwarebundle",
@@ -163,14 +123,6 @@
       "end_at": "2027-01-08T19:00:00"
     },
     {
-      "key": "appliedacousticsbundle_softwarebundle",
-      "url": "https://humblebundle.com/software/applied-acoustics-bundle",
-      "machine_name": "appliedacousticsbundle_softwarebundle",
-      "title": "APPLIED ACOUSTICS Bundle (Music instruments, synthesizers, effect plug-ins) ",
-      "category": "software",
-      "end_at": "2027-01-13T19:00:00"
-    },
-    {
       "key": "best_of_humble_bundle_sampletraxxeverythingbundle_softwarebundle",
       "url": "https://humblebundle.com/software/best-of-humblebundle-sampletraxx-everything-bundle-software",
       "machine_name": "best_of_humble_bundle_sampletraxxeverythingbundle_softwarebundle",
@@ -179,18 +131,26 @@
       "end_at": "2027-01-08T19:00:00"
     },
     {
-      "key": "partygamesfortheholidays_bundle",
-      "url": "https://humblebundle.com/games/party-games-for-the-holidays",
-      "machine_name": "partygamesfortheholidays_bundle",
-      "title": "Party Games for the Holidays",
-      "category": "games",
-      "end_at": "2027-01-13T05:00:00"
-    },
-    {
       "key": "relicsoftheoldgodslovecraftianstleffigies_softwarebundle",
       "url": "https://humblebundle.com/software/relicsoftheoldgodslovecraftianstleffigies-softwarebundle",
       "machine_name": "relicsoftheoldgodslovecraftianstleffigies_softwarebundle",
       "title": "Relics of the Old Gods – Lovecraftian STL Effigies Bundle by NSMiniatures",
+      "category": "software",
+      "end_at": "2027-01-08T19:00:00"
+    },
+    {
+      "key": "completegodot4bundle_softwarebundle",
+      "url": "https://humblebundle.com/software/complete-godot-4-bundle-software",
+      "machine_name": "completegodot4bundle_softwarebundle",
+      "title": "Complete Godot 4 Bundle",
+      "category": "software",
+      "end_at": "2027-01-08T19:00:00"
+    },
+    {
+      "key": "bestofgodot4megapolygonassetsbundle_softwarebundle",
+      "url": "https://humblebundle.com/software/best-of-godot4-mega-polygon-assets-bundle-software",
+      "machine_name": "bestofgodot4megapolygonassetsbundle_softwarebundle",
+      "title": "Best of GODOT4 Mega Polygon Assets Bundle",
       "category": "software",
       "end_at": "2027-01-08T19:00:00"
     },
@@ -203,14 +163,6 @@
       "end_at": "2027-01-09T19:00:00"
     },
     {
-      "key": "completegodot4bundle_softwarebundle",
-      "url": "https://humblebundle.com/software/complete-godot-4-bundle-software",
-      "machine_name": "completegodot4bundle_softwarebundle",
-      "title": "Complete Godot 4 Bundle",
-      "category": "software",
-      "end_at": "2027-01-08T19:00:00"
-    },
-    {
       "key": "generativeaiskillsbundle_softwarebundle",
       "url": "https://humblebundle.com/software/ai-powered-professional-generative-ai-skills-bundle-software",
       "machine_name": "generativeaiskillsbundle_softwarebundle",
@@ -219,12 +171,52 @@
       "end_at": "2027-01-14T19:00:00"
     },
     {
-      "key": "diceinthedungeonbyfanroll_bookbundle",
-      "url": "https://humblebundle.com/games/dice-in-the-dungeon-by-fanroll-books",
-      "machine_name": "diceinthedungeonbyfanroll_bookbundle",
-      "title": "Humble RPG: Dice in the Dungeon By FanRoll",
+      "key": "bestofhumblebundle_completedesignstudio_softwarebundle",
+      "url": "https://humblebundle.com/software/best-of-humble-bundle-complete-design-studio",
+      "machine_name": "bestofhumblebundle_completedesignstudio_softwarebundle",
+      "title": "Best of Humble Bundle: Complete Design Studio",
+      "category": "software",
+      "end_at": "2027-01-14T19:00:00"
+    },
+    {
+      "key": "1000printableterraintilesbymasterofrealms_softwarebundle",
+      "url": "https://humblebundle.com/software/1000-printable-terrain-tiles-by-master-of-realms-software",
+      "machine_name": "1000printableterraintilesbymasterofrealms_softwarebundle",
+      "title": "Humble RPG: 1,000+ 3D-Printable Terrain Tiles by Master of Realms",
+      "category": "software",
+      "end_at": "2027-01-15T19:00:00"
+    },
+    {
+      "key": "best-of-humble-bundle-buildersvaulthivemindunrealedition_softwarebundle",
+      "url": "https://humblebundle.com/software/best-of-humble-bundle-builders-vault-hivemind-unreal-edition-software",
+      "machine_name": "best-of-humble-bundle-buildersvaulthivemindunrealedition_softwarebundle",
+      "title": "Best of The Builder’s Vault by Hivemind - Unreal Engine Edition",
+      "category": "software",
+      "end_at": "2027-01-15T19:00:00"
+    },
+    {
+      "key": "beatemups2games",
+      "url": "https://humblebundle.com/games/beatdown-brigade-bundle",
+      "machine_name": "beatemups2games",
+      "title": "Beatdown Brigade Bundle",
       "category": "games",
-      "end_at": "2027-01-08T19:00:00"
+      "end_at": "2027-01-08T05:00:00"
+    },
+    {
+      "key": "winterindiehorrors_bundle",
+      "url": "https://humblebundle.com/games/winter-indie-horrors",
+      "machine_name": "winterindiehorrors_bundle",
+      "title": "Winter Indie Horrors",
+      "category": "games",
+      "end_at": "2027-01-16T05:00:00"
+    },
+    {
+      "key": "partygamesfortheholidays_bundle",
+      "url": "https://humblebundle.com/games/party-games-for-the-holidays",
+      "machine_name": "partygamesfortheholidays_bundle",
+      "title": "Party Games for the Holidays",
+      "category": "games",
+      "end_at": "2027-01-13T05:00:00"
     },
     {
       "key": "tidyupcleanupforcampkasem",
@@ -259,76 +251,12 @@
       "end_at": "2027-01-09T05:00:00"
     },
     {
-      "key": "bestofgodot4megapolygonassetsbundle_softwarebundle",
-      "url": "https://humblebundle.com/software/best-of-godot4-mega-polygon-assets-bundle-software",
-      "machine_name": "bestofgodot4megapolygonassetsbundle_softwarebundle",
-      "title": "Best of GODOT4 Mega Polygon Assets Bundle",
-      "category": "software",
+      "key": "diceinthedungeonbyfanroll_bookbundle",
+      "url": "https://humblebundle.com/games/dice-in-the-dungeon-by-fanroll-books",
+      "machine_name": "diceinthedungeonbyfanroll_bookbundle",
+      "title": "Humble RPG: Dice in the Dungeon By FanRoll",
+      "category": "games",
       "end_at": "2027-01-08T19:00:00"
-    },
-    {
-      "key": "arthurcclarkelibraryopenroadmedia_bookbundle",
-      "url": "https://humblebundle.com/books/the-arthur-c-clarke-library-by-open-road-media",
-      "machine_name": "arthurcclarkelibraryopenroadmedia_bookbundle",
-      "title": "Humble Book Bundle: The Arthur C. Clarke Library by Open Road Media",
-      "category": "books",
-      "end_at": "2027-01-14T19:00:00"
-    },
-    {
-      "key": "agenticcodingtoolkitclaudecodecodexandcopilotbypackt_bookbundle",
-      "url": "https://humblebundle.com/books/agentic-coding-toolkit-claude-code-codex-copilot-packt-books",
-      "machine_name": "agenticcodingtoolkitclaudecodecodexandcopilotbypackt_bookbundle",
-      "title": "Agentic Coding Toolkit: Claude Code, Codex & Copilot by Packt",
-      "category": "books",
-      "end_at": "2027-01-11T19:00:00"
-    },
-    {
-      "key": "glutenfreebakingcookingmacmillanandopenroad_bookbundle",
-      "url": "https://humblebundle.com/books/gluten-free-baking-and-cooking-for-everyone-by-macmillan-and-open-road-media",
-      "machine_name": "glutenfreebakingcookingmacmillanandopenroad_bookbundle",
-      "title": "Humble Book Bundle: Gluten-Free Baking & Cooking for Everyone by Macmillan and Open Road Media",
-      "category": "books",
-      "end_at": "2027-01-09T19:00:00"
-    },
-    {
-      "key": "upgradeyourhumanskillsforthenewyearberrettkoehler_ebookbundle",
-      "url": "https://humblebundle.com/books/upgrade-your-human-skills-for-the-new-year-berrett-koehler-books",
-      "machine_name": "upgradeyourhumanskillsforthenewyearberrettkoehler_ebookbundle",
-      "title": "Humble Book Bundle: Upgrade Your Human Skills for the New Year! by Berrett-Koehler",
-      "category": "books",
-      "end_at": "2027-01-16T19:00:00"
-    },
-    {
-      "key": "theworldofhalodarkhorse_bookbundle",
-      "url": "https://humblebundle.com/books/the-world-of-halo-dark-horse-books",
-      "machine_name": "theworldofhalodarkhorse_bookbundle",
-      "title": "The World of HALO by Dark Horse",
-      "category": "books",
-      "end_at": "2027-01-07T19:00:00"
-    },
-    {
-      "key": "unlockthepowerofmicrosoftofficeaiautomationeduxpress_bookbundle",
-      "url": "https://humblebundle.com/books/unlock-the-power-of-microsoft-office-ai-automation-eduxpress-books",
-      "machine_name": "unlockthepowerofmicrosoftofficeaiautomationeduxpress_bookbundle",
-      "title": "Unlock the Power of Microsoft Office & AI Automation by EduXpress",
-      "category": "books",
-      "end_at": "2027-01-13T19:00:00"
-    },
-    {
-      "key": "theultimatecertificationbookbundlecomptialinuxawsandnvidia_softwarebundle",
-      "url": "https://humblebundle.com/books/the-ultimate-certification-book-bundle-comptia-linux-aws-and-nvidia-bundle",
-      "machine_name": "theultimatecertificationbookbundlecomptialinuxawsandnvidia_softwarebundle",
-      "title": "The Ultimate Certification Book Bundle - CompTIA, Linux, AWS and NVIDIA",
-      "category": "books",
-      "end_at": "2027-01-16T19:00:00"
-    },
-    {
-      "key": "paranoiarpgmegabundlebymongoosepublishing_ttrpgbundle",
-      "url": "https://humblebundle.com/books/paranoiarpgmegabundlebymongoosepublishing-ttrpgbundle",
-      "machine_name": "paranoiarpgmegabundlebymongoosepublishing_ttrpgbundle",
-      "title": "Humble RPG Bundle: Paranoia RPG Mega Bundle by Mongoose Publishing",
-      "category": "books",
-      "end_at": "2027-01-10T19:00:00"
     },
     {
       "key": "drawingfantasyfigurescalligraphyopenroadmedia_bookbundle",
@@ -339,20 +267,76 @@
       "end_at": "2027-01-12T19:00:00"
     },
     {
+      "key": "glutenfreebakingcookingmacmillanandopenroad_bookbundle",
+      "url": "https://humblebundle.com/books/gluten-free-baking-and-cooking-for-everyone-by-macmillan-and-open-road-media",
+      "machine_name": "glutenfreebakingcookingmacmillanandopenroad_bookbundle",
+      "title": "Humble Book Bundle: Gluten-Free Baking & Cooking for Everyone by Macmillan and Open Road Media",
+      "category": "books",
+      "end_at": "2027-01-09T19:00:00"
+    },
+    {
+      "key": "agenticcodingtoolkitclaudecodecodexandcopilotbypackt_bookbundle",
+      "url": "https://humblebundle.com/books/agentic-coding-toolkit-claude-code-codex-copilot-packt-books",
+      "machine_name": "agenticcodingtoolkitclaudecodecodexandcopilotbypackt_bookbundle",
+      "title": "Agentic Coding Toolkit: Claude Code, Codex & Copilot by Packt",
+      "category": "books",
+      "end_at": "2027-01-11T19:00:00"
+    },
+    {
+      "key": "paranoiarpgmegabundlebymongoosepublishing_ttrpgbundle",
+      "url": "https://humblebundle.com/books/paranoiarpgmegabundlebymongoosepublishing-ttrpgbundle",
+      "machine_name": "paranoiarpgmegabundlebymongoosepublishing_ttrpgbundle",
+      "title": "Humble RPG Bundle: Paranoia RPG Mega Bundle by Mongoose Publishing",
+      "category": "books",
+      "end_at": "2027-01-10T19:00:00"
+    },
+    {
+      "key": "theultimatecertificationbookbundlecomptialinuxawsandnvidia_softwarebundle",
+      "url": "https://humblebundle.com/books/the-ultimate-certification-book-bundle-comptia-linux-aws-and-nvidia-bundle",
+      "machine_name": "theultimatecertificationbookbundlecomptialinuxawsandnvidia_softwarebundle",
+      "title": "The Ultimate Certification Book Bundle - CompTIA, Linux, AWS and NVIDIA",
+      "category": "books",
+      "end_at": "2027-01-16T19:00:00"
+    },
+    {
+      "key": "upgradeyourhumanskillsforthenewyearberrettkoehler_ebookbundle",
+      "url": "https://humblebundle.com/books/upgrade-your-human-skills-for-the-new-year-berrett-koehler-books",
+      "machine_name": "upgradeyourhumanskillsforthenewyearberrettkoehler_ebookbundle",
+      "title": "Humble Book Bundle: Upgrade Your Human Skills for the New Year! by Berrett-Koehler",
+      "category": "books",
+      "end_at": "2027-01-16T19:00:00"
+    },
+    {
+      "key": "unlockthepowerofmicrosoftofficeaiautomationeduxpress_bookbundle",
+      "url": "https://humblebundle.com/books/unlock-the-power-of-microsoft-office-ai-automation-eduxpress-books",
+      "machine_name": "unlockthepowerofmicrosoftofficeaiautomationeduxpress_bookbundle",
+      "title": "Unlock the Power of Microsoft Office & AI Automation by EduXpress",
+      "category": "books",
+      "end_at": "2027-01-13T19:00:00"
+    },
+    {
+      "key": "theworldofhalodarkhorse_bookbundle",
+      "url": "https://humblebundle.com/books/the-world-of-halo-dark-horse-books",
+      "machine_name": "theworldofhalodarkhorse_bookbundle",
+      "title": "The World of HALO by Dark Horse",
+      "category": "books",
+      "end_at": "2027-01-07T19:00:00"
+    },
+    {
+      "key": "arthurcclarkelibraryopenroadmedia_bookbundle",
+      "url": "https://humblebundle.com/books/the-arthur-c-clarke-library-by-open-road-media",
+      "machine_name": "arthurcclarkelibraryopenroadmedia_bookbundle",
+      "title": "Humble Book Bundle: The Arthur C. Clarke Library by Open Road Media",
+      "category": "books",
+      "end_at": "2027-01-14T19:00:00"
+    },
+    {
       "key": "automatedtriumph_autobattlersbundle",
       "url": "https://humblebundle.com/games/automated-triumph-auto-battlers-bundle",
       "machine_name": "automatedtriumph_autobattlersbundle",
       "title": "Automated Triumph: Auto Battlers Bundle",
       "category": "games",
       "end_at": "2027-01-07T05:00:00"
-    },
-    {
-      "key": "robotechcollectiontitancomics_bookbundle",
-      "url": "https://humblebundle.com/books/robotech-collection-titan-comics-books",
-      "machine_name": "robotechcollectiontitancomics_bookbundle",
-      "title": "Humble Comics Bundle: The Robotech Collection by Titan Comics",
-      "category": "books",
-      "end_at": "2027-01-06T19:00:00"
     },
     {
       "key": "choctopusplatformperil_bundle",
@@ -368,6 +352,14 @@
       "machine_name": "bestofhumblebundleapprehensionenginesamplelibrary_softwarebundle",
       "title": "Best of Humble Bundle Apprehension Engine Sample Library by Ovani",
       "category": "software",
+      "end_at": "2027-01-06T19:00:00"
+    },
+    {
+      "key": "robotechcollectiontitancomics_bookbundle",
+      "url": "https://humblebundle.com/books/robotech-collection-titan-comics-books",
+      "machine_name": "robotechcollectiontitancomics_bookbundle",
+      "title": "Humble Comics Bundle: The Robotech Collection by Titan Comics",
+      "category": "books",
       "end_at": "2027-01-06T19:00:00"
     },
     {
@@ -403,19 +395,19 @@
       "end_at": "2027-01-18T19:00:00"
     },
     {
-      "key": "softwaredevelopershandytools_softwarebundle",
-      "url": "https://humblebundle.com/software/software-developers-handy-tools-software",
-      "machine_name": "softwaredevelopershandytools_softwarebundle",
-      "title": "Software Developer’s Handy Tools",
-      "category": "software",
-      "end_at": "2027-01-16T19:00:00"
-    },
-    {
       "key": "thenewprogrammingparadigmwithpythonandrustbyapressspringer_bookbundle",
       "url": "https://humblebundle.com/books/the-new-programming-paradigm-with-python-and-rust-by-apress-springer",
       "machine_name": "thenewprogrammingparadigmwithpythonandrustbyapressspringer_bookbundle",
       "title": "The New Programming Paradigm with Python and Rust by Apress Springer",
       "category": "books",
+      "end_at": "2027-01-16T19:00:00"
+    },
+    {
+      "key": "softwaredevelopershandytools_softwarebundle",
+      "url": "https://humblebundle.com/software/software-developers-handy-tools-software",
+      "machine_name": "softwaredevelopershandytools_softwarebundle",
+      "title": "Software Developer’s Handy Tools",
+      "category": "software",
       "end_at": "2027-01-16T19:00:00"
     },
     {
@@ -425,14 +417,6 @@
       "title": "Late-Night Visual Novels: Lo-Fi & Heart Beats",
       "category": "games",
       "end_at": "2027-01-09T05:00:00"
-    },
-    {
-      "key": "solorpglibrarypartspermillionencore_bookbundle",
-      "url": "https://humblebundle.com/books/solorpglibrarypartspermillionencore-bookbundle",
-      "machine_name": "solorpglibrarypartspermillionencore_bookbundle",
-      "title": "The Solo RPG Library by Parts Per Million Encore",
-      "category": "books",
-      "end_at": "2027-01-01T19:00:00"
     },
     {
       "key": "fullthrottleracingbundle_bundle",
@@ -467,14 +451,6 @@
       "end_at": "2027-01-05T05:00:00"
     },
     {
-      "key": "ultimategameaudiobundle_softwarebundle",
-      "url": "https://humblebundle.com/software/gigantic-game-audio-bundle-access-300000-premium-music-and-sound-effects-2-software",
-      "machine_name": "ultimategameaudiobundle_softwarebundle",
-      "title": "Gigantic Game Audio Bundle - Access 300,000 Premium Music and Sound Effects",
-      "category": "software",
-      "end_at": "2027-01-07T19:00:00"
-    },
-    {
       "key": "bladeskingdombundle",
       "url": "https://humblebundle.com/games/blades-kingdom-bundle",
       "machine_name": "bladeskingdombundle",
@@ -483,12 +459,12 @@
       "end_at": "2027-01-02T05:00:00"
     },
     {
-      "key": "levelupyourlinuxskills_softwarebundle",
-      "url": "https://humblebundle.com/software/level-up-your-linux-skills-software",
-      "machine_name": "levelupyourlinuxskills_softwarebundle",
-      "title": "Level Up Your Linux Skills",
+      "key": "ultimategameaudiobundle_softwarebundle",
+      "url": "https://humblebundle.com/software/gigantic-game-audio-bundle-access-300000-premium-music-and-sound-effects-2-software",
+      "machine_name": "ultimategameaudiobundle_softwarebundle",
+      "title": "Gigantic Game Audio Bundle - Access 300,000 Premium Music and Sound Effects",
       "category": "software",
-      "end_at": "2027-01-01T21:00:00"
+      "end_at": "2027-01-07T19:00:00"
     }
   ]
 }

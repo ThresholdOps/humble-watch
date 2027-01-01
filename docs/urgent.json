@@ -1,50 +1,6 @@
 {
-  "generated_at": "2026-12-31T23:27:34Z",
+  "generated_at": "2027-01-01T23:29:35Z",
   "expires_today": [
-    {
-      "category": "software",
-      "title": "End of Year Unreal Engine Bundle",
-      "url": "https://humblebundle.com/software/endofyear-unrealenginebundle-softwarebundle",
-      "description": "Monolith Megastructure, Sun Temple Modular Kit, Modular Legendary Forge, Beach House Modular Kit, Alien Portal, Fantasy Ruins, Runestone Forest, Medieval Fantasy City Kit, Fantasy Portal, Monolith Sanctuary, Sci-Fi Brutalist Palace",
-      "long_description": "Monolith Megastructure, Sun Temple Modular Kit, Modular Legendary Forge, Beach House Modular Kit, Alien Portal, Fantasy Ruins, Runestone Forest, Medieval Fantasy City Kit, Fantasy Portal, Monolith Sanctuary, Sci-Fi Brutalist Palace",
-      "start_at": "2026-12-30T23:56:19",
-      "end_at": "2027-01-01T03:00:00",
-      "days_left": 0.15,
-      "hours_left": 3.5,
-      "machine_name": "endofyearunrealenginebundle_softwarebundle",
-      "bundles_sold": 0,
-      "tile_stamp": "software"
-    },
-    {
-      "category": "books",
-      "title": "The Solo RPG Library by Parts Per Million Encore",
-      "url": "https://humblebundle.com/books/solorpglibrarypartspermillionencore-bookbundle",
-      "description": "Alone in the Dark, Old School Solo, Solo Adventures for SWN, OSR Solo, Maze Rat, A Lonely Knave, Players Guide to Solo Role-Play, Lone Star, Solo Fate, Solo Dungeon World, Dungeon Crawl Solo",
-      "long_description": "Alone in the Dark, Old School Solo, Solo Adventures for SWN, OSR Solo, Maze Rat, A Lonely Knave, Players Guide to Solo Role-Play, Lone Star, Solo Fate, Solo Dungeon World, Dungeon Crawl Solo",
-      "start_at": "2026-12-12T09:26:19",
-      "end_at": "2027-01-01T19:00:00",
-      "days_left": 0.81,
-      "hours_left": 19.5,
-      "machine_name": "solorpglibrarypartspermillionencore_bookbundle",
-      "bundles_sold": 0,
-      "tile_stamp": "books"
-    },
-    {
-      "category": "software",
-      "title": "Level Up Your Linux Skills",
-      "url": "https://humblebundle.com/software/level-up-your-linux-skills-software",
-      "description": "Linux Foundation Certified System Administrator (LFCS), CompTIA Linux+ (XK0-006) - The Total Course, Red Hat Training and Certification - RHEL 9 (RH134), Red Hat Ansible Automation Training – RHEL 9 (RH294), Kubernetes and Cloud Native Associate (KCNA) with Practice Exams, Docker and Kubernetes Masterclass: From Beginner to Advanced, Linux Essentials for Pentesting \u0026 Bug Bounty Hunting (2026), Reverse Engineering Masterclass: IDA, Ghidra, Linux \u0026 x86_64, System Administration Automation with AI - Smart Scripting for Modern IT Professionals, The Ultimate Linux Bootcamp for DevOps SRE \u0026 Cloud Engineers, Start with AlmaLinux - Your Free Path to Enterprise-Level Linux",
-      "long_description": "Linux Foundation Certified System Administrator (LFCS), CompTIA Linux+ (XK0-006) - The Total Course, Red Hat Training and Certification - RHEL 9 (RH134), Red Hat Ansible Automation Training – RHEL 9 (RH294), Kubernetes and Cloud Native Associate (KCNA) with Practice Exams, Docker and Kubernetes Masterclass: From Beginner to Advanced, Linux Essentials for Pentesting \u0026 Bug Bounty Hunting (2026), Reverse Engineering Masterclass: IDA, Ghidra, Linux \u0026 x86_64, System Administration Automation with AI - Smart Scripting for Modern IT Professionals, The Ultimate Linux Bootcamp for DevOps SRE \u0026 Cloud Engineers, Start with AlmaLinux - Your Free Path to Enterprise-Level Linux",
-      "start_at": "2026-11-28T18:16:59",
-      "end_at": "2027-01-01T21:00:00",
-      "days_left": 0.9,
-      "hours_left": 21.5,
-      "machine_name": "levelupyourlinuxskills_softwarebundle",
-      "bundles_sold": 0,
-      "tile_stamp": "software"
-    }
-  ],
-  "expires_tomorrow": [
     {
       "category": "games",
       "title": "Full Throttle Racing Bundle",
@@ -53,8 +9,8 @@
       "long_description": "Formula Legends – Formula E: Electric Evolution Bundle, #DRIVE Rally, Clustertruck, GRIP: Combat Racing, DEADLINE DELIVERY, Drift Island, SpeedRunners, Guts and Glory, Jalopy, Xenon Racer, ALL-STAR Fruit Racing",
       "start_at": "2026-12-12T09:26:19",
       "end_at": "2027-01-02T05:00:00",
-      "days_left": 1.23,
-      "hours_left": 29.5,
+      "days_left": 0.23,
+      "hours_left": 5.5,
       "machine_name": "fullthrottleracingbundle_bundle",
       "bundles_sold": 0,
       "tile_stamp": "games"
@@ -67,41 +23,28 @@
       "long_description": "Mordhau Complete Bundle, King Arthur: Knight's Tale, Diplomacy is Not an Option, For The King II: Tinkerers Of Fate Character Pack, For The King II: Fallen Oaths Character Pack, Scriptorium: Master of Manuscripts, For the King II, Border Pioneer, Greedfall",
       "start_at": "2026-12-03T19:27:37",
       "end_at": "2027-01-02T05:00:00",
-      "days_left": 1.23,
-      "hours_left": 29.5,
+      "days_left": 0.23,
+      "hours_left": 5.5,
       "machine_name": "bladeskingdombundle",
       "bundles_sold": 0,
       "tile_stamp": "games"
     }
   ],
+  "expires_tomorrow": null,
   "expires_within_72h": [
     {
       "category": "software",
-      "title": "End of Year Unreal Engine Bundle",
-      "url": "https://humblebundle.com/software/endofyear-unrealenginebundle-softwarebundle",
-      "description": "Monolith Megastructure, Sun Temple Modular Kit, Modular Legendary Forge, Beach House Modular Kit, Alien Portal, Fantasy Ruins, Runestone Forest, Medieval Fantasy City Kit, Fantasy Portal, Monolith Sanctuary, Sci-Fi Brutalist Palace",
-      "long_description": "Monolith Megastructure, Sun Temple Modular Kit, Modular Legendary Forge, Beach House Modular Kit, Alien Portal, Fantasy Ruins, Runestone Forest, Medieval Fantasy City Kit, Fantasy Portal, Monolith Sanctuary, Sci-Fi Brutalist Palace",
-      "start_at": "2026-12-30T23:56:19",
-      "end_at": "2027-01-01T03:00:00",
-      "days_left": 0.15,
-      "hours_left": 3.5,
-      "machine_name": "endofyearunrealenginebundle_softwarebundle",
+      "title": "Christmas Giving: The 3D Worlds Unreal Unity Godot Engine Bundle",
+      "url": "https://humblebundle.com/software/christmas-giving-3d-worlds-software",
+      "description": "Christmas Decorations Megapack, The Christmas Market, Siege of Ponthus Environment, Frozen Norse Environment, Frozen Harbor Fortress (Unreal Engine), American Drive | Modular Winter House (Unreal Engine), Norwegian Winter Island Village Megapack, Modular Stylized Christmas Market (Unreal Engine), Warm Christmas, Stylized Christmas Town (Unreal Engine), Stylized Christmas Amusement Park (Unreal Engine)",
+      "long_description": "Christmas Decorations Megapack, The Christmas Market, Siege of Ponthus Environment, Frozen Norse Environment, Frozen Harbor Fortress (Unreal Engine), American Drive | Modular Winter House (Unreal Engine), Norwegian Winter Island Village Megapack, Modular Stylized Christmas Market (Unreal Engine), Warm Christmas, Stylized Christmas Town (Unreal Engine), Stylized Christmas Amusement Park (Unreal Engine)",
+      "start_at": "2026-12-15T13:51:03",
+      "end_at": "2027-01-04T19:00:00",
+      "days_left": 2.81,
+      "hours_left": 67.5,
+      "machine_name": "christmasgiving3dworldsbundle_softwarebundle",
       "bundles_sold": 0,
       "tile_stamp": "software"
-    },
-    {
-      "category": "books",
-      "title": "The Solo RPG Library by Parts Per Million Encore",
-      "url": "https://humblebundle.com/books/solorpglibrarypartspermillionencore-bookbundle",
-      "description": "Alone in the Dark, Old School Solo, Solo Adventures for SWN, OSR Solo, Maze Rat, A Lonely Knave, Players Guide to Solo Role-Play, Lone Star, Solo Fate, Solo Dungeon World, Dungeon Crawl Solo",
-      "long_description": "Alone in the Dark, Old School Solo, Solo Adventures for SWN, OSR Solo, Maze Rat, A Lonely Knave, Players Guide to Solo Role-Play, Lone Star, Solo Fate, Solo Dungeon World, Dungeon Crawl Solo",
-      "start_at": "2026-12-12T09:26:19",
-      "end_at": "2027-01-01T19:00:00",
-      "days_left": 0.81,
-      "hours_left": 19.5,
-      "machine_name": "solorpglibrarypartspermillionencore_bookbundle",
-      "bundles_sold": 0,
-      "tile_stamp": "books"
     },
     {
       "category": "games",
@@ -111,8 +54,8 @@
       "long_description": "Formula Legends – Formula E: Electric Evolution Bundle, #DRIVE Rally, Clustertruck, GRIP: Combat Racing, DEADLINE DELIVERY, Drift Island, SpeedRunners, Guts and Glory, Jalopy, Xenon Racer, ALL-STAR Fruit Racing",
       "start_at": "2026-12-12T09:26:19",
       "end_at": "2027-01-02T05:00:00",
-      "days_left": 1.23,
-      "hours_left": 29.5,
+      "days_left": 0.23,
+      "hours_left": 5.5,
       "machine_name": "fullthrottleracingbundle_bundle",
       "bundles_sold": 0,
       "tile_stamp": "games"
@@ -125,25 +68,11 @@
       "long_description": "Mordhau Complete Bundle, King Arthur: Knight's Tale, Diplomacy is Not an Option, For The King II: Tinkerers Of Fate Character Pack, For The King II: Fallen Oaths Character Pack, Scriptorium: Master of Manuscripts, For the King II, Border Pioneer, Greedfall",
       "start_at": "2026-12-03T19:27:37",
       "end_at": "2027-01-02T05:00:00",
-      "days_left": 1.23,
-      "hours_left": 29.5,
+      "days_left": 0.23,
+      "hours_left": 5.5,
       "machine_name": "bladeskingdombundle",
       "bundles_sold": 0,
       "tile_stamp": "games"
-    },
-    {
-      "category": "software",
-      "title": "Level Up Your Linux Skills",
-      "url": "https://humblebundle.com/software/level-up-your-linux-skills-software",
-      "description": "Linux Foundation Certified System Administrator (LFCS), CompTIA Linux+ (XK0-006) - The Total Course, Red Hat Training and Certification - RHEL 9 (RH134), Red Hat Ansible Automation Training – RHEL 9 (RH294), Kubernetes and Cloud Native Associate (KCNA) with Practice Exams, Docker and Kubernetes Masterclass: From Beginner to Advanced, Linux Essentials for Pentesting \u0026 Bug Bounty Hunting (2026), Reverse Engineering Masterclass: IDA, Ghidra, Linux \u0026 x86_64, System Administration Automation with AI - Smart Scripting for Modern IT Professionals, The Ultimate Linux Bootcamp for DevOps SRE \u0026 Cloud Engineers, Start with AlmaLinux - Your Free Path to Enterprise-Level Linux",
-      "long_description": "Linux Foundation Certified System Administrator (LFCS), CompTIA Linux+ (XK0-006) - The Total Course, Red Hat Training and Certification - RHEL 9 (RH134), Red Hat Ansible Automation Training – RHEL 9 (RH294), Kubernetes and Cloud Native Associate (KCNA) with Practice Exams, Docker and Kubernetes Masterclass: From Beginner to Advanced, Linux Essentials for Pentesting \u0026 Bug Bounty Hunting (2026), Reverse Engineering Masterclass: IDA, Ghidra, Linux \u0026 x86_64, System Administration Automation with AI - Smart Scripting for Modern IT Professionals, The Ultimate Linux Bootcamp for DevOps SRE \u0026 Cloud Engineers, Start with AlmaLinux - Your Free Path to Enterprise-Level Linux",
-      "start_at": "2026-11-28T18:16:59",
-      "end_at": "2027-01-01T21:00:00",
-      "days_left": 0.9,
-      "hours_left": 21.5,
-      "machine_name": "levelupyourlinuxskills_softwarebundle",
-      "bundles_sold": 0,
-      "tile_stamp": "software"
     }
   ]
 }
